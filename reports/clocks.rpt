@@ -1,0 +1,62 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec 12 23:02:40 2026
+| Host         : DESKTOP-QLSCVRA running 64-bit major release  (build 9200)
+| Command      : report_clocks -file C:/FPGA_PROJECTS/DESIGN/VGA_ColorBar/ColorBar/reports_20261212_225719/clocks.rpt
+| Design       : color_bar_top
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock               Period(ns)  Waveform(ns)    Attributes  Sources
+clk                 10.000      {0.000 5.000}   P           {clk}
+clk_out1_clk_wiz_0  40.000      {0.000 20.000}  P,G,A       {U_CLK/inst/mmcm_adv_inst/CLKOUT0}
+clkfbout_clk_wiz_0  10.000      {0.000 5.000}   P,G,A       {U_CLK/inst/mmcm_adv_inst/CLKFBOUT}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : clk_out1_clk_wiz_0
+Master Source       : U_CLK/inst/mmcm_adv_inst/CLKIN1
+Master Clock        : clk
+Edges               : {1 2 3}
+Edge Shifts(ns)     : {0.000 15.000 30.000}
+Generated Sources   : {U_CLK/inst/mmcm_adv_inst/CLKOUT0}
+
+Generated Clock     : clkfbout_clk_wiz_0
+Master Source       : U_CLK/inst/mmcm_adv_inst/CLKIN1
+Master Clock        : clk
+Multiply By         : 1
+Generated Sources   : {U_CLK/inst/mmcm_adv_inst/CLKFBOUT}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+Clock  Jitter(ns)
+clk    0.100
+
